@@ -922,7 +922,7 @@
           const analyzeBtn = document.getElementById("analyzeBtn");
           analyzeBtn.disabled = true;
           analyzeBtn.innerHTML =
-            '<div class="spinner"></div><span>Analyzing...</span>';
+            '<div class="spinner"></div><span>Analysing...</span>';
 
           try {
             const response = await fetch("/api/info", {
@@ -950,7 +950,7 @@
             showToast("Network error: " + error.message, "error");
           } finally {
             analyzeBtn.disabled = false;
-            analyzeBtn.innerHTML = "<span>Analyze</span>";
+            analyzeBtn.innerHTML = "<span>Analyse</span>";
           }
         });
 

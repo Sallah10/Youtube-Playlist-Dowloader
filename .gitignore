@@ -1,7 +1,5 @@
 # Downloaded videos and temporary files
 **/downloads/
-merge_videos.bat
-FFMPEG_GUIDE.md
 index_old.html
 
 # Python virtual environments
